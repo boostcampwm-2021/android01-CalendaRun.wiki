@@ -2,7 +2,8 @@
 <details>
 <summary><b>week1</b></summary>
 <div markdown="1">   
-[211026]()
+
+[211026](https://github.com/boostcampwm-2021/android01-calandar/wiki/211026-scrum)
 
 [211027]()
 
