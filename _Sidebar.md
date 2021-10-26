@@ -23,7 +23,7 @@
 </div>
 </details>
 
-# Ground Rule
+# 🤡 Ground Rule
 
 [Team Rule](https://github.com/boostcampwm-2021/android01-calandar/wiki/Team-Rule)
 
