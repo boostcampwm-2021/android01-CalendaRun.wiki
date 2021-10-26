@@ -3,10 +3,10 @@
 <summary><b>week1</b></summary>
 <div markdown="1">   
 
-- [211026](https://github.com/boostcampwm-2021/android01-calandar/wiki/211026-scrum)
-- [211027]()
-- [211028]()
-- [211029]()
+- [211026 스크럼](https://github.com/boostcampwm-2021/android01-calandar/wiki/211026-스크럼)
+- [211027 스크럼]()
+- [211028 스크럼]()
+- [211029 스크럼]()
 
 </div>
 </details>
@@ -15,13 +15,11 @@
 <summary><b>week2</b></summary>
 <div markdown="1">   
 
-[21]()
+- [21 스크럼]()
+- [21 스크럼]()
+- [21 스크럼]()
+- [21 스크럼]()
 
-[21]()
-
-[21]()
-
-[21]()
 </div>
 </details>
 
