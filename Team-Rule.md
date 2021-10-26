@@ -7,7 +7,7 @@
 ## Git 컨벤션
 
 ## 요구사항 분석
-백로그는 어떻게?
+- figma, google sheet 작성
 
 ## 프로토타입 작성
 figma?
