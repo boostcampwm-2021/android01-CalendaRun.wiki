@@ -3,7 +3,8 @@
 <summary><b>week1</b></summary>
 <div markdown="1">   
 
-- [211026 스크럼](https://github.com/boostcampwm-2021/android01-calandar/wiki/211026-스크럼)
+<!--[210000 스크럼](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/210000-스크럼)-->
+- [211026 스크럼](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/211026-스크럼)
 - [211027 스크럼](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/211027-스크럼)
 - [211028 스크럼]()
 - [211029 스크럼]()
