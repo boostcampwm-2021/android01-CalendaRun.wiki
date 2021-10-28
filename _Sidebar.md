@@ -16,7 +16,7 @@
 
 # ⚙ Setting
 - 🛠 [프로젝트 설정](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/프로젝트-설정)
-- 🖥 개발 환경
+- 🖥 [개발 환경](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD)
 
 # 📆 Daily Scrum
 <details>
