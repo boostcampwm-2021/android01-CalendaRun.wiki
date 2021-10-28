@@ -8,6 +8,7 @@
 
 # 🤡 Ground Rule
 - 🧐 [팀 규칙](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99) 
+- 💸 [협업](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/%ED%98%91%EC%97%85)
 
 # ✏️ Convention
 - ⌨ [코딩 컨벤션](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
