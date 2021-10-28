@@ -2,9 +2,7 @@
 
 ## [스크럼 가이드](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/%F0%9F%A7%90-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B0%80%EC%9D%B4%EB%93%9C)
 
-## 코드 컨벤션
-
-## Git 컨벤션
+## [코딩 컨벤션](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ## [프로젝트 설정](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/프로젝트-설정)
 
