@@ -26,7 +26,7 @@
 <!--[210000 스크럼](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/210000-스크럼)-->
 - [211026 스크럼](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC#1026)
 - [211027 스크럼](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC#1027)
-- [211028 스크럼](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/%ED%98%91%EC%97%85)
+- [211028 스크럼](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC#3일차회고)
 - [211029 스크럼]()
 
 </div>
