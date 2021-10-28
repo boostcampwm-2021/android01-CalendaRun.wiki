@@ -1,7 +1,5 @@
 # 🤡 Ground Rule
 
-[🎮 Team Rule](https://github.com/boostcampwm-2021/android01-calandar/wiki/🎮-Team-Rule)
-
 [🧐 팀 규칙](https://github.com/boostcampwm-2021/android01-calandar/wiki/%F0%9F%A7%90-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B0%80%EC%9D%B4%EB%93%9C) 
 
 [코딩 컨벤션](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
