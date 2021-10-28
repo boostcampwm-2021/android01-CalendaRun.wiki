@@ -6,6 +6,8 @@
 
 ## Git 컨벤션
 
+## [프로젝트 설정](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/프로젝트-설정)
+
 ## 요구사항 분석
 - figma, google sheet 작성
 
