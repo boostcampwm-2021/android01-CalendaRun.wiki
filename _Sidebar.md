@@ -24,9 +24,9 @@
 <div markdown="1">   
 
 <!--[210000 스크럼](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/210000-스크럼)-->
-- [211026 스크럼](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/211026-스크럼)
-- [211027 스크럼](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/211027-스크럼)
-- [211028 스크럼](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/211028-스크럼)
+- [211026 스크럼](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/%ED%98%91%EC%97%85)
+- [211027 스크럼](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/%ED%98%91%EC%97%85)
+- [211028 스크럼](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/%ED%98%91%EC%97%85)
 - [211029 스크럼]()
 
 </div>
