@@ -9,8 +9,7 @@
 ## 요구사항 분석
 - figma, google sheet 작성
 
-## 프로토타입 작성
-figma?
+## [프로토타입](https://www.figma.com/file/f1V4JJinMyF0ZPv5Krqa39/Untitled?node-id=0%3A1)
 
 ## 개발 환경 구축
 
