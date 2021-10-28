@@ -12,7 +12,7 @@
 
 # ✏️ Convention
 - ⌨ [코딩 컨벤션](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
-- 🐈‍⬛ [Git 컨벤션](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/Git-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- 🌳 [Git 컨벤션](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/Git-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 # ⚙ Setting
 - 🛠 [프로젝트 설정](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/프로젝트-설정)
