@@ -1,6 +1,6 @@
 # 🧨 Project
 
-- 🧩 기획
+- 🧩 [기획](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/%EA%B8%B0%ED%9A%8D)
 - 📋 요구사항
   - [figma](https://www.figma.com/file/vAAmBNwDsIiC9YzSEiSxCv/Untitled)
   - [google sheet](https://docs.google.com/spreadsheets/d/11td2bnmG7gzeYL5YFO96Hj5Sy3nQfgub6IWgPe18LpA/edit#gid=2081874115)
