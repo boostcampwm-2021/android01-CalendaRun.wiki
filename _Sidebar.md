@@ -20,7 +20,7 @@
 
 # 📆 Daily Scrum
 <details>
-<summary><b>week1</b></summary>
+<summary><b>1주차</b></summary>
 <div markdown="1">   
 
 <!--[210000 스크럼](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/210000-스크럼)-->
@@ -33,7 +33,7 @@
 </details>
 
 <details>
-<summary><b>week2</b></summary>
+<summary><b>2주차</b></summary>
 <div markdown="1">   
 
 - [21 스크럼]()
