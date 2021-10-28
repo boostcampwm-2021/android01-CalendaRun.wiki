@@ -26,7 +26,7 @@
 
 # 🤡 Ground Rule
 
-[🎮 Team Rule](https://github.com/boostcampwm-2021/android01-calandar/wiki/🎮Team-Rule)
+[🎮 Team Rule](https://github.com/boostcampwm-2021/android01-calandar/wiki/🎮-Team-Rule)
 
 [🧐 스크럼 가이드](https://github.com/boostcampwm-2021/android01-calandar/wiki/%F0%9F%A7%90-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EA%B0%80%EC%9D%B4%EB%93%9C) 
 
