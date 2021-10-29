@@ -19,15 +19,15 @@
 - 🖥 [개발 환경](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD)
 
 # 📆 Daily Scrum
+<!--[210000 스크럼](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC#1026)-->
 <details>
 <summary><b>1주차</b></summary>
 <div markdown="1">   
 
-<!--[210000 스크럼](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/210000-스크럼)-->
 - [211026 스크럼](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC#1026)
 - [211027 스크럼](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC#1027)
 - [211028 스크럼](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC#1028)
-- [211029 스크럼]()
+- [211029 스크럼](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC#1029)
 
 </div>
 </details>
@@ -36,10 +36,7 @@
 <summary><b>2주차</b></summary>
 <div markdown="1">   
 
-- [21 스크럼]()
-- [21 스크럼]()
-- [21 스크럼]()
-- [21 스크럼]()
+
 
 </div>
 </details>
