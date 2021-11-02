@@ -14,7 +14,7 @@ main - develop - feature 브랜치를 사용
 커밋 메시지는 세 부분으로 구성된다.
 
 ```
-Issue-<issue number> type: subject
+Issue #<issue number> type: subject
 
 body(option)
 
