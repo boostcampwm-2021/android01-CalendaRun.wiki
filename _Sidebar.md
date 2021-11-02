@@ -38,6 +38,7 @@
 <div markdown="1">   
 
 - [211101 스프린트](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/211101-스프린트-계획)
+- [211102 스크럼](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC#1102)
 
 </div>
 </details>
