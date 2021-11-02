@@ -58,3 +58,41 @@ body에서 각각의 라인당 **72자**를 초과해선 안된다.
 - Resolves: 이슈를 해결했을 때 사용
 - Ref: 참고할 이슈가 있을 때 사용
 - Related to: 해당 커밋에 관련된 이슈번호 (아직 해결되지 않은 경우)
+
+## 이슈 & PR 템플릿
+
+### issue
+- 라벨 달기(app, library, chore, bug, hotfix, feature)
+- project달기
+- 마일스톤 달기
+- asignees 지정
+
+#### 제목
+prefix 없이 수행할 작업을 간략히 작성
+ex) CalendarView 구현
+
+#### 진행 상황
+- [ ] ex) 
+- [ ] 레이아웃 구성
+- [ ] 
+
+
+### pull request
+
+[뱅크샐러드 참고](https://blog.banksalad.com/tech/banksalad-code-review-culture/)
+
+#### 제목
+issue 와 동일하게 작성
+
+#### what is this pr
+<!-- - pr에 관련된 issue number와 관련 문서 작성
+- 해결한 issue -> Resolve: #2 -->
+
+#### Changes
+<!-- - pr에서 변경된 내용 ex) 월단위 달력 디자인 변경 -->
+
+#### screenshot
+<!-- - 변경된 내용과 관련된 스크린샷(보이지 않는 경우 생략) -->
+
+#### testchecklist(가능?)
+<!-- - 테스트 코드를 작성한경우 리스트업 -->
