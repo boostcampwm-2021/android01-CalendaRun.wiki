@@ -60,7 +60,7 @@ body에서 각각의 라인당 **72자**를 초과해선 안된다.
 - Related to: 해당 커밋에 관련된 이슈번호 (아직 해결되지 않은 경우)
 
 ## 이슈 & PR 템플릿
-
+```plain
 ### issue
 - 라벨 달기(app, library, chore, bug, hotfix, feature)
 - project달기
@@ -75,12 +75,13 @@ ex) CalendarView 구현
 - [ ] ex) 
 - [ ] 레이아웃 구성
 - [ ] 
-
+```
 
 ### pull request
 
 [뱅크샐러드 참고](https://blog.banksalad.com/tech/banksalad-code-review-culture/)
 
+```plain
 #### 제목
 issue 와 동일하게 작성
 
@@ -96,3 +97,4 @@ issue 와 동일하게 작성
 
 #### testchecklist(가능?)
 <!-- - 테스트 코드를 작성한경우 리스트업 -->
+```
