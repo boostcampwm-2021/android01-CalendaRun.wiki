@@ -73,7 +73,7 @@
 <summary><b>5주차</b></summary>
 <div markdown="1">   
 
-- [211122 스프린트(https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/211122-스프린트-계획)
+- [211122 스프린트](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/211122-스프린트-계획)
 
 </div>
 </details>
