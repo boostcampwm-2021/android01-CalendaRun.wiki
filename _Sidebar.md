@@ -6,7 +6,7 @@
   - [google sheet](https://docs.google.com/spreadsheets/d/11td2bnmG7gzeYL5YFO96Hj5Sy3nQfgub6IWgPe18LpA/edit#gid=2081874115)
 - 🎨 [프로토타입](https://www.figma.com/file/f1V4JJinMyF0ZPv5Krqa39/Untitled?node-id=0%3A1)
 - 🏁 [간트차트](https://docs.google.com/spreadsheets/d/1iBbATDRm5x1p62lKyhyejI3zQApLQMNSVczdzdbYnlU/edit#gid=1709744959)
-- 🎞 [ERD[(https://gitmind.com/app/flowchart/85d795caac51fd2f64cac0e7f0e7c7e5)
+- 🎞 [ERD](https://gitmind.com/app/flowchart/85d795caac51fd2f64cac0e7f0e7c7e5)
 
 # 🤡 Ground Rule
 - 🧐 [팀 규칙](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99) 
