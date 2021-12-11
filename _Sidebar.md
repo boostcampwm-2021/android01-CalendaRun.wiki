@@ -103,7 +103,7 @@
 - [3 주차](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0#week3)
 - [4 주차](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0#week4)
 - [5 주차](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0#week5)
-- [최종](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/회고
+- [최종](https://github.com/boostcampwm-2021/android01-CalendaRun/wiki/회고)
 
 </div>
 </details>
